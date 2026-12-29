@@ -1,0 +1,76 @@
+.proofEntry{color:#712b41;font-size:14px;gap:5px;min-height:28px}
+.proofEntry svg{width:16px;height:16px}
+.proofEntry:hover{text-decoration:underline;text-underline-offset:4px}
+.proofMore{justify-content:flex-start;width:100%;padding:10px 6px;border-bottom:1px solid var(--line);gap:12px;margin-bottom:5px}
+.proofMore small{margin-left:auto;font-size:13px}
+#strength{padding:0;background:#fffcf5;border-radius:4px;width:min(930px,95vw);max-width:95vw;max-height:94vh;max-height:94dvh;overscroll-behavior:contain;--navy:#19397f;--rust:#ae3520;--dim:#70685f;--rail:#d8d3cb}
+#strength::backdrop{background:#24181678;backdrop-filter:blur(9px)}
+body:has(#strength[open]){overflow:hidden}
+.studyLayout{display:grid;grid-template-columns:49% minmax(0,1fr)}
+.trialPrint{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#f9f6ed;min-width:0}
+#strike{width:100%;height:auto;max-width:100%}
+.trialNumbers{display:flex;align-items:center;justify-content:space-between;width:89%;min-height:52px;font-size:13px;gap:8px;color:var(--dim);border-top:1px solid var(--rail)}
+.trialNumbers b{font:15px var(--mono);color:var(--navy);white-space:nowrap}
+.trialNumbers #tintAvg{color:var(--rust)}
+.inkAbsent{position:absolute;top:46%;color:var(--dim);font-size:14px;letter-spacing:.14em}
+.trialControls{padding:clamp(19px,3vw,40px);padding-bottom:12px;display:flex;flex-direction:column;gap:22px;min-width:0}
+.trialTitle,.degreeLine label,.trialLevels,.trialQuick{display:flex;align-items:center;justify-content:space-between;gap:7px}
+.trialKicker{font:12px var(--mono);letter-spacing:.1em;color:var(--dim)}
+.trialTitle h2{font:normal 29px/1.25 var(--serif);margin:8px 0 0}
+#closeTrial{margin:-12px -8px auto 0}
+.trialTabs,.trialSave{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.trialTabs{border-block:1px solid var(--rail)}
+.trialTabs button{padding:11px 0;color:var(--dim)}
+.trialTabs button[aria-pressed=true]{color:var(--ink);box-shadow:inset 0 -2px var(--ink)}
+.trialLevels{gap:3px}
+.trialLevels span{font-size:14px;margin-right:auto}
+.trialLevels button{font:14px/34px var(--mono);min-width:13%;color:var(--dim)}
+.trialLevels button[aria-pressed=true],.trialLevels button:hover{background:#2e2826;color:#fff}
+.degreeLine{--blue:var(--navy)}
+.degreeLine.tint{--blue:var(--rust)}
+.degreeLine label{gap:10px;color:var(--blue);margin-bottom:4px}
+.degreeLine label b{font-weight:500;font-size:17px}
+.degreeLine label span{font-size:13px;color:var(--dim)}
+.degreeLine output{margin-left:auto;font:21px var(--mono)}
+#strength input[type=range]{display:block;height:24px}
+.trialQuick{border-bottom:1px solid var(--rail);padding-bottom:18px;gap:0}
+.trialQuick button{color:var(--dim);padding:4px 5px}
+.trialQuick button[aria-pressed=true],.trialQuick button:hover{color:var(--ink);text-decoration:underline;text-underline-offset:5px}
+.trialQuick button:first-child{color:var(--navy)}
+.trialQuick button:nth-child(2){color:var(--rust)}
+.trialBottom{margin-top:auto}
+.trialBottom p{font-size:13px;color:var(--dim);line-height:1.7;margin:0 0 15px}
+.trialSave{gap:8px}
+.trialSave button{border:1px solid var(--rail);height:42px;font-size:14px;gap:4px;border-radius:2px}
+.trialSave button:first-child{background:#2e2826;border-color:#2e2826;color:white}
+.trialSave button:hover{border-color:var(--ink)}
+.trialSave button svg{width:15px;height:15px}
+#proofStatus{min-height:22px;font-size:12px;color:var(--dim);padding-top:6px;text-align:center}
+@media(max-width:870px){
+ .studyLayout{grid-template-columns:47% minmax(0,1fr)}
+ .trialControls{gap:16px;padding:23px 18px 6px}
+ .trialNumbers{width:92%;font-size:12px}
+ .trialNumbers b{font-size:13px}
+ .trialSave{gap:4px}.trialSave button{font-size:13px}
+}
+@media(max-width:720px){
+ .studyLayout{display:flex;flex-direction:column;padding-top:54px;position:relative}
+ .trialTitle{position:absolute;left:0;right:0;top:0;height:54px;padding:0 17px}
+ .trialKicker{display:none}
+ .trialTitle h2{font-size:21px;margin:0}
+ #closeTrial{margin:0 -8px 0 auto}
+ #strength{width:min(94vw,480px)}
+ #strike{width:auto;max-height:min(42vh,410px);max-height:min(42dvh,410px)}
+ .trialNumbers{min-height:36px}
+ .trialControls{gap:12px;padding:8px 15px 4px}
+ .trialTabs button{padding:7px 0}
+ .degreeLine label{margin:0}.degreeLine label b{font-size:15px}.degreeLine output{font-size:17px}
+ .trialQuick{padding-bottom:10px}.trialQuick button{font-size:13px}
+ .trialBottom p{font-size:12px;margin:0 0 10px}
+ .trialSave button{height:38px;font-size:13px}
+}
+@media(max-width:380px){
+ .trialSave button svg{display:none}
+ .trialNumbers{width:94%;font-size:11px}.trialNumbers b{font-size:12px}
+ .degreeLine label span,.trialLevels span{font-size:12px}
+}
